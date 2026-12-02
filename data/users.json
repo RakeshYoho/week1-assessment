@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "city": "Gwenborough",
+    "lat": "-37.3159"
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "city": "Wisokyburgh",
+    "lat": "-43.9509"
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "city": "McKenziehaven",
+    "lat": "-68.6102"
+  },
+  {
+    "id": 4,
+    "name": "Patricia Lebsack",
+    "city": "South Elvis",
+    "lat": "29.4572"
+  },
+  {
+    "id": 5,
+    "name": "Chelsey Dietrich",
+    "city": "Roscoeview",
+    "lat": "-31.8129"
+  },
+  {
+    "id": 6,
+    "name": "Mrs. Dennis Schulist",
+    "city": "South Christy",
+    "lat": "-71.4197"
+  },
+  {
+    "id": 7,
+    "name": "Kurtis Weissnat",
+    "city": "Howemouth",
+    "lat": "24.8918"
+  },
+  {
+    "id": 8,
+    "name": "Nicholas Runolfsdottir V",
+    "city": "Aliyaview",
+    "lat": "-14.3990"
+  },
+  {
+    "id": 9,
+    "name": "Glenna Reichert",
+    "city": "Bartholomebury",
+    "lat": "24.6463"
+  },
+  {
+    "id": 10,
+    "name": "Clementina DuBuque",
+    "city": "Lebsackbury",
+    "lat": "-38.2386"
+  }
+]
